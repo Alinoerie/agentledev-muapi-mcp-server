@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     siteName: "muapi MCP"
   },
   icons: {
-    icon: [{ url: "/favicon.svg", type: "image/svg+xml" }]
+    icon: [{ url: "/favicon.svg", type: "image/svg+xml", sizes: "any" }]
   }
 };
 
